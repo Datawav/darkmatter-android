@@ -598,4 +598,6 @@
     <string name="toast_signed_out_and_wiped">Account cancellato da questo dispositivo</string>
     <string name="toast_couldnt_wipe_account">Impossibile cancellare l\'account</string>
     <string name="wipe">Cancella</string>
+    <string name="profile_is_public">Il profilo è pubblico</string>
+    <string name="profile_public_description">Le informazioni del tuo profilo saranno visibili a tutti sulla rete.</string>
 </resources>

@@ -598,4 +598,6 @@
     <string name="toast_signed_out_and_wiped">Cuenta borrada de este dispositivo</string>
     <string name="toast_couldnt_wipe_account">No se pudo borrar la cuenta</string>
     <string name="wipe">Borrar</string>
+    <string name="profile_is_public">El perfil es público</string>
+    <string name="profile_public_description">La información de tu perfil será visible para todos en la red.</string>
 </resources>

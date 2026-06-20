@@ -607,4 +607,6 @@
     <string name="toast_signed_out_and_wiped">Аккаунт стёрт с этого устройства</string>
     <string name="toast_couldnt_wipe_account">Не удалось стереть аккаунт</string>
     <string name="wipe">Стереть</string>
+    <string name="profile_is_public">Профиль публичный</string>
+    <string name="profile_public_description">Информация вашего профиля будет видна всем в сети.</string>
 </resources>

@@ -595,4 +595,6 @@
     <string name="toast_signed_out_and_wiped">Hesap bu cihazdan silindi</string>
     <string name="toast_couldnt_wipe_account">Hesap silinemedi</string>
     <string name="wipe">Sil</string>
+    <string name="profile_is_public">Profil herkese açık</string>
+    <string name="profile_public_description">Profil bilgileriniz ağdaki herkes tarafından görülebilir.</string>
 </resources>

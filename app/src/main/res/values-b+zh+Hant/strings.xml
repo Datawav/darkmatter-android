@@ -589,4 +589,6 @@
     <string name="toast_signed_out_and_wiped">帳戶已從本裝置清除</string>
     <string name="toast_couldnt_wipe_account">無法清除帳戶</string>
     <string name="wipe">清除</string>
+    <string name="profile_is_public">個人檔案是公開的</string>
+    <string name="profile_public_description">您的個人檔案資訊會讓網路上的所有人看見。</string>
 </resources>

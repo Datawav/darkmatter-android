@@ -595,4 +595,6 @@
     <string name="toast_signed_out_and_wiped">Konto von diesem Gerät gelöscht</string>
     <string name="toast_couldnt_wipe_account">Konto konnte nicht gelöscht werden</string>
     <string name="wipe">Löschen</string>
+    <string name="profile_is_public">Profil ist öffentlich</string>
+    <string name="profile_public_description">Deine Profilinformationen sind für alle im Netzwerk sichtbar.</string>
 </resources>

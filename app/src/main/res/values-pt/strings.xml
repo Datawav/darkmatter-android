@@ -598,4 +598,6 @@
     <string name="toast_signed_out_and_wiped">Conta apagada deste dispositivo</string>
     <string name="toast_couldnt_wipe_account">Não foi possível apagar a conta</string>
     <string name="wipe">Apagar</string>
+    <string name="profile_is_public">O perfil é público</string>
+    <string name="profile_public_description">As informações do seu perfil serão visíveis para todos na rede.</string>
 </resources>
